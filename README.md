@@ -8,36 +8,36 @@ The goal of this repository is to show how project documentation can be structur
 
 # Project Center Concept
 
-## 1. Назначение
+## 1. Purpose
 
-Project Center — это концепт небольшого управляемого центра проектной работы на базе Microsoft 365 и Power Platform.
+Project Center is a concept for a lightweight, managed project workspace based on Microsoft 365 and Power Platform.
 
-Многие компании уже используют Microsoft 365, Teams, SharePoint, Outlook и Excel, но проектная информация часто остаётся разрозненной. Документы лежат в одном месте, переписка — в другом, встречи — отдельно, задачи — отдельно, а история решений теряется.
+Many companies already use Microsoft 365, Teams, SharePoint, Outlook, and Excel, but project information is often scattered. Documents are stored in one place, email communication in another, meetings and tasks are handled separately, and the history of decisions is often lost.
 
-Project Center связывает эту информацию вокруг одного центрального объекта — проекта.
+Project Center connects this information around one central object: the project.
 
-Проект становится не просто записью в таблице, а рабочим центром, через который можно видеть клиента, контакты, документы, события, автоматизацию и дальнейшие действия.
+A project becomes not just a database record, but a working interface where the user can see the client, contacts, documents, events, automation, and next actions.
 
-## 2. Основная проблема
+## 2. Core Problem
 
-У малых и средних проектных компаний часто уже есть цифровые инструменты, но нет единого проектного центра.
+Small and medium project-driven companies often already have digital tools, but they do not have one central project workspace.
 
-Типичная ситуация:
+A typical situation:
 
-- документы хранятся в SharePoint;
-- переписка идёт через Outlook;
-- обсуждения проходят в Teams;
-- часть данных ведётся в Excel;
-- задачи фиксируются отдельно;
-- история проекта не собрана в одном месте.
+- documents are stored in SharePoint;
+- emails are handled in Outlook;
+- discussions happen in Teams;
+- some data is maintained in Excel;
+- tasks are managed separately;
+- the project history is not collected in one place.
 
-В результате сотруднику сложно быстро ответить на простые вопросы:
+As a result, it is difficult for an employee to quickly answer simple questions:
 
-- что сейчас происходит по проекту;
-- где лежат документы;
-- кто клиент и контактное лицо;
-- какие решения уже были приняты;
-- какие действия нужно выполнить дальше.
+- what is currently happening in the project;
+- where the project documents are stored;
+- who the client and contact person are;
+- which decisions have already been made;
+- what actions should be completed next.
 
 ```mermaid
 %%{init: {
@@ -71,11 +71,11 @@ flowchart LR
     classDef old fill:#FFF1DD,stroke:#E5A85A,color:#111827,stroke-width:1px;
 ```
 
-## 3. Идея решения
+## 3. Solution Idea
 
-Project Center не заменяет Microsoft 365. Он использует Microsoft 365 как основу и добавляет управляемый слой для проектной работы.
+Project Center does not replace Microsoft 365. It uses Microsoft 365 as the foundation and adds a managed layer for project work.
 
-Компания продолжает работать в знакомой среде:
+The company continues to work in a familiar environment:
 
 - Microsoft 365;
 - Teams;
@@ -83,7 +83,7 @@ Project Center не заменяет Microsoft 365. Он использует Mi
 - Outlook;
 - Power Platform.
 
-В центре находится интерфейс проекта. С ним связываются клиент, контакты, документы, история действий, автоматизация и дальнейшие сценарии.
+At the center is the project interface. It connects the client, contacts, documents, project history, automation, and future scenarios.
 
 ```mermaid
 %%{init: {
@@ -121,36 +121,36 @@ flowchart TB
     classDef auto fill:#F3E8FF,stroke:#A855F7,color:#111827,stroke-width:1px;
 ```
 
-## 4. Ценность для клиента
+## 4. Value for the Client
 
-Project Center даёт клиенту не новую сложную систему, а понятный рабочий центр поверх уже используемой среды Microsoft.
+Project Center gives the client a clear working center on top of the Microsoft environment they already use. It is not a large and complex system that has to replace everything at once.
 
-Основная ценность:
+Core value:
 
-- меньше поиска информации;
-- понятная история проекта;
-- документы связаны с конкретным проектом;
-- команда видит актуальное состояние;
-- новые процессы можно подключать постепенно;
-- не нужно сразу внедрять большую дорогую систему.
+- less time spent searching for information;
+- a clear project history;
+- documents connected to the right project;
+- the team can see the current project state;
+- new processes can be added step by step;
+- the company does not need to start with a large and expensive system implementation.
 
-Это особенно важно для небольших проектных компаний, где нет отдельной внутренней IT-команды, но есть регулярные проекты, клиенты, документы, встречи и сроки.
+This is especially useful for small project-driven companies that do not have a dedicated internal IT team but regularly work with projects, clients, documents, meetings, and deadlines.
 
-## 5. Базовое ядро решения
+## 5. Core Solution Model
 
-Базовое ядро Project Center состоит из небольшого набора сущностей и связей.
+The core of Project Center consists of a small set of entities and relationships.
 
-Минимальный состав:
+Minimum structure:
 
-- проект;
-- компания;
-- контакт;
-- пользователь / ответственный;
-- документы проекта;
-- история действий;
-- автоматизация.
+- project;
+- company;
+- contact;
+- responsible person;
+- project documents;
+- project history;
+- automation.
 
-Это ядро можно быстро адаптировать под разные виды бизнеса: архитектура, инженерия, монтаж, сервисные работы, солнечные установки, производство или другие проектные услуги.
+This core can be quickly adapted for different types of businesses: architecture, engineering, installation services, solar installations, manufacturing, technical services, or other project-based services.
 
 ```mermaid
 %%{init: {
@@ -187,13 +187,13 @@ flowchart LR
     classDef auto fill:#F3E8FF,stroke:#A855F7,color:#111827,stroke-width:1px;
 ```
 
-## 6. Пример рабочего сценария
+## 6. Example Working Scenario
 
-Один из ключевых сценариев Project Center — автоматическое создание проектной папки.
+One of the key Project Center scenarios is automatic project folder creation.
 
-Пользователь создаёт проект и нажимает сохранение. После этого система создаёт папку проекта в SharePoint, формирует имя папки по номеру и названию проекта, сохраняет ссылку в интерфейсе проекта и отправляет уведомление в Teams.
+The user creates a project and saves it. After that, the system creates a project folder in SharePoint, generates the folder name from the project number and project name, saves the folder link in the project interface, and sends a notification to Teams.
 
-Так проект сразу получает своё рабочее место для документов.
+This gives every project its own working space for documents immediately after creation.
 
 ```mermaid
 %%{init: {
@@ -259,11 +259,11 @@ sequenceDiagram
     end
 ```
 
-## 7. Поэтапное развитие
+## 7. Step-by-Step Development
 
-Project Center можно внедрять постепенно.
+Project Center can be implemented gradually.
 
-Сначала создаётся базовый центр проекта. Затем подключается управление документами, потом простая автоматизация, затем дополнительные процессы и AI-сценарии.
+First, the basic project center is created. Then document management is connected. After that, simple automation, additional business processes, and AI scenarios can be added.
 
 ```mermaid
 %%{init: {
@@ -292,40 +292,40 @@ flowchart LR
     classDef ai fill:#DDEBFF,stroke:#5B8DEF,color:#111827,stroke-width:1px;
 ```
 
-## 8. Для кого подходит
+## 8. Suitable Use Cases
 
-Project Center подходит компаниям, у которых работа строится вокруг проектов, клиентов, документов и коммуникации.
+Project Center is suitable for companies whose work is organized around projects, clients, documents, and communication.
 
-Примеры:
+Examples:
 
-- архитектурные бюро;
-- инженерные компании;
-- монтажные компании;
-- компании по солнечным установкам;
-- сервисные компании;
-- небольшие производственные и технические компании.
+- architecture studios;
+- engineering companies;
+- installation companies;
+- solar installation companies;
+- service companies;
+- small manufacturing and technical companies.
 
-Общий признак таких компаний: у них уже есть Microsoft 365, но нет единого проектного центра.
+The common pattern is simple: these companies already use Microsoft 365, but they do not have one central project workspace.
 
-## 9. Что показывает демонстрация
+## 9. What the Demo Shows
 
-Демонстрация Project Center показывает подход, а не финальный продукт.
+The Project Center demo shows the approach, not a finished product.
 
-Главная идея демонстрации:
+Main demo idea:
 
-- создать проект;
-- связать его с клиентом и контактами;
-- показать проектные поля;
-- создать или открыть папку документов;
-- показать уведомление в Teams;
-- объяснить, как это может развиваться дальше.
+- create a project;
+- connect it with a client and contacts;
+- show project fields;
+- create or open the document folder;
+- show a Teams notification;
+- explain how the solution can evolve further.
 
-Такой демонстрационный контур показывает, что из Microsoft 365 и Power Platform можно быстро собрать понятную основу информационной системы для проектной компании.
+This demonstration shows how Microsoft 365 and Power Platform can be used to quickly build a clear information system foundation for a project-driven company.
 
-## 10. Итог
+## 10. Summary
 
-Project Center — это способ превратить уже имеющиеся инструменты Microsoft 365 в управляемую проектную среду.
+Project Center is a way to turn existing Microsoft 365 tools into a managed project environment.
 
-Он помогает компании не искать информацию по разным местам, а работать через единый проектный центр: проект, клиент, контакты, документы, история и автоматизация.
+It helps the company stop searching for information in different places and start working through one project center: project, client, contacts, documents, history, and automation.
 
-Главная ценность концепта — быстрый старт, понятная структура и возможность постепенного развития без резкой замены всей цифровой среды компании.
+The main value of the concept is a fast start, clear structure, and gradual development without replacing the company’s entire digital environment.
